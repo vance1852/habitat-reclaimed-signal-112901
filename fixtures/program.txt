@@ -1,0 +1,6 @@
+plant wetland
+signal stop = inlet_loss
+signal east = not stop and not west when gate_in
+signal west = not stop and not east when gate_in
+signal pool = previous(east, false)
+branch south = request_south and not stop
