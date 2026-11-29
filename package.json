@@ -1,0 +1,19 @@
+{
+  "name": "reclaimed-gate-workshop",
+  "version": "1.0.0",
+  "description": "再生水演练合成闸组的规程编译与解释工具（不接真实设备，仅标准库）",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "compile": "node src/cli.mjs compile",
+    "run:group": "node src/cli.mjs run --target group",
+    "run:serial": "node src/cli.mjs run --target serial",
+    "ledger": "node src/cli.mjs ledger",
+    "explain": "node src/cli.mjs explain"
+  },
+  "license": "UNLICENSED"
+}

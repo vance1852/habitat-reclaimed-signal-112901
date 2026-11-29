@@ -1,0 +1,89 @@
+{
+  "cases": [
+    {
+      "id": "off",
+      "inlet_loss": true,
+      "gate_in": true,
+      "request_south": false
+    },
+    {
+      "id": "run",
+      "inlet_loss": false,
+      "gate_in": true,
+      "request_south": true
+    }
+  ],
+  "targets": {
+    "group": {
+      "atomic": true,
+      "gateMoves": 2
+    },
+    "serial": {
+      "atomic": false,
+      "gateMoves": 1
+    }
+  },
+  "flow": {
+    "limit": 1,
+    "pairs": [
+      [
+        "east",
+        "west"
+      ]
+    ]
+  },
+  "plan": {
+    "from": {
+      "east": true,
+      "west": false
+    },
+    "to": {
+      "east": false,
+      "west": true
+    }
+  },
+  "records": [
+    {
+      "tick": 5,
+      "gate": "east",
+      "ack": "received"
+    },
+    {
+      "tick": 5,
+      "gate": "west",
+      "confirmed": true
+    },
+    {
+      "tick": 6,
+      "gate": "east",
+      "confirmed": false
+    }
+  ],
+  "signals": [
+    {
+      "tick": 4,
+      "id": "off"
+    },
+    {
+      "tick": 5,
+      "id": "run"
+    },
+    {
+      "tick": 6,
+      "id": "off"
+    }
+  ],
+  "confirmedBefore": {
+    "tick": 4,
+    "east": true,
+    "west": false,
+    "source": "备用工位初始读回"
+  },
+  "interlock": {
+    "maxOpen": 1,
+    "gatePair": [
+      "east",
+      "west"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "signals": {
+    "inlet_loss": "DI01_INLET_LOSS",
+    "gate_in": "DI02_GATE_ENABLE",
+    "request_south": "DI03_SOUTH_REQ",
+    "east": "KV10_EAST",
+    "west": "KV11_WEST",
+    "pool": "LT20_RETURN_POOL",
+    "stop": "ST30_STOP",
+    "south": "BR40_SOUTH"
+  },
+  "cases": {
+    "off": "SCENE_OFF",
+    "run": "SCENE_RUN"
+  }
+}

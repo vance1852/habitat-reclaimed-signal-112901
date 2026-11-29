@@ -1,0 +1,7 @@
+plant wetland_b
+# 另一套点位表下的同构规程：抽象点名不变，实际点名由 points.json 映射。
+signal stop = inlet_loss
+signal east = not stop and not west when gate_in
+signal west = not stop and not east when gate_in
+signal pool = previous(east, false)
+branch south = request_south and not stop
